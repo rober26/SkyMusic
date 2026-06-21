@@ -1,0 +1,39 @@
+# --- Entornos y dependencias ---
+node_modules/
+venv/
+env/
+.env
+.env.local
+.venv
+__pycache__/
+*.pyc
+
+# --- React Native / Expo ---
+.expo/
+dist/
+build/
+ios/
+android/
+# Nota: Si haces 'prebuild' (comando npx expo prebuild), 
+# las carpetas ios/ y android/ se autogeneran, 
+# por eso es mejor no subirlas al repo.
+
+# --- Python / FastAPI ---
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# --- IDEs y Editores ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Archivos de sistema y logs ---
+*.log
+*.tmp
+tmp_downloads/
+db.sqlite3
+*.db
